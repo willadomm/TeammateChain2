@@ -1,0 +1,542 @@
+[
+  {
+    "id": 0,
+    "origin": "Sammy Sosa",
+    "dest": "Chris Sale",
+    "par": 2
+  },
+  {
+    "id": 1,
+    "origin": "Ray Schalk",
+    "dest": "Tony Cuccinello",
+    "par": 2
+  },
+  {
+    "id": 2,
+    "origin": "Frank Robinson",
+    "dest": "Thornton Lee",
+    "par": 3
+  },
+  {
+    "id": 3,
+    "origin": "Bobby Grich",
+    "dest": "Luis Aparicio",
+    "par": 2
+  },
+  {
+    "id": 4,
+    "origin": "Joe Nuxhall",
+    "dest": "Jim Hegan",
+    "par": 2
+  },
+  {
+    "id": 5,
+    "origin": "Brian Downing",
+    "dest": "Mike Lum",
+    "par": 2
+  },
+  {
+    "id": 6,
+    "origin": "Lee Smith",
+    "dest": "Vada Pinson",
+    "par": 3
+  },
+  {
+    "id": 7,
+    "origin": "Ted Lyons",
+    "dest": "John Smoltz",
+    "par": 4
+  },
+  {
+    "id": 8,
+    "origin": "Dolf Luque",
+    "dest": "Tony Perez",
+    "par": 3
+  },
+  {
+    "id": 9,
+    "origin": "Shano Collins",
+    "dest": "Mike Flanagan",
+    "par": 4
+  },
+  {
+    "id": 10,
+    "origin": "Wilbur Wood",
+    "dest": "Billy Goodman",
+    "par": 2
+  },
+  {
+    "id": 11,
+    "origin": "Rube Bressler",
+    "dest": "Ted Lyons",
+    "par": 2
+  },
+  {
+    "id": 12,
+    "origin": "Hoyt Wilhelm",
+    "dest": "Billy Goodman",
+    "par": 2
+  },
+  {
+    "id": 13,
+    "origin": "Rick Miller",
+    "dest": "Mel Harder",
+    "par": 3
+  },
+  {
+    "id": 14,
+    "origin": "Bobby Adams",
+    "dest": "Dale Murphy",
+    "par": 3
+  },
+  {
+    "id": 15,
+    "origin": "Willis Hudlin",
+    "dest": "Brooks Robinson",
+    "par": 3
+  },
+  {
+    "id": 16,
+    "origin": "Johnny Cooney",
+    "dest": "Charlie Root",
+    "par": 2
+  },
+  {
+    "id": 17,
+    "origin": "Luke Sewell",
+    "dest": "Terry Turner",
+    "par": 2
+  },
+  {
+    "id": 18,
+    "origin": "Bobby Adams",
+    "dest": "Terry Crowley",
+    "par": 2
+  },
+  {
+    "id": 19,
+    "origin": "Phil Niekro",
+    "dest": "Rube Bressler",
+    "par": 4
+  },
+  {
+    "id": 20,
+    "origin": "Thornton Lee",
+    "dest": "Paul Konerko",
+    "par": 4
+  },
+  {
+    "id": 21,
+    "origin": "Frank Robinson",
+    "dest": "Mike Flanagan",
+    "par": 2
+  },
+  {
+    "id": 22,
+    "origin": "Luke Appling",
+    "dest": "Lee Smith",
+    "par": 4
+  },
+  {
+    "id": 23,
+    "origin": "Tris Speaker",
+    "dest": "Frank Robinson",
+    "par": 4
+  },
+  {
+    "id": 24,
+    "origin": "Jim Rice",
+    "dest": "Charlie Root",
+    "par": 4
+  },
+  {
+    "id": 25,
+    "origin": "Grady Hatton",
+    "dest": "Willis Hudlin",
+    "par": 2
+  },
+  {
+    "id": 26,
+    "origin": "Javy Lopez",
+    "dest": "Eddie Miksis",
+    "par": 3
+  },
+  {
+    "id": 27,
+    "origin": "Ellis Burks",
+    "dest": "Bobby Adams",
+    "par": 3
+  },
+  {
+    "id": 28,
+    "origin": "John Smoltz",
+    "dest": "Lou Boudreau",
+    "par": 3
+  },
+  {
+    "id": 29,
+    "origin": "Andy Etchebarren",
+    "dest": "Zack Taylor",
+    "par": 4
+  },
+  {
+    "id": 30,
+    "origin": "Ernie Banks",
+    "dest": "Guy Bush",
+    "par": 2
+  },
+  {
+    "id": 31,
+    "origin": "Joey Votto",
+    "dest": "Minnie Minoso",
+    "par": 3
+  },
+  {
+    "id": 32,
+    "origin": "Joey Votto",
+    "dest": "Dave Philley",
+    "par": 4
+  },
+  {
+    "id": 33,
+    "origin": "Gabby Hartnett",
+    "dest": "Terry Turner",
+    "par": 2
+  },
+  {
+    "id": 34,
+    "origin": "Mike Lum",
+    "dest": "Gabby Hartnett",
+    "par": 4
+  },
+  {
+    "id": 35,
+    "origin": "Early Wynn",
+    "dest": "Chipper Jones",
+    "par": 4
+  },
+  {
+    "id": 36,
+    "origin": "Bill Buckner",
+    "dest": "Eddie Murray",
+    "par": 2
+  },
+  {
+    "id": 37,
+    "origin": "Chris Sale",
+    "dest": "John Smoltz",
+    "par": 2
+  },
+  {
+    "id": 38,
+    "origin": "Rabbit Maranville",
+    "dest": "Jake Daubert",
+    "par": 2
+  },
+  {
+    "id": 39,
+    "origin": "Early Wynn",
+    "dest": "Jim Palmer",
+    "par": 2
+  },
+  {
+    "id": 40,
+    "origin": "Bob Feller",
+    "dest": "Ryne Sandberg",
+    "par": 3
+  },
+  {
+    "id": 41,
+    "origin": "John Lowenstein",
+    "dest": "Paul Assenmacher",
+    "par": 2
+  },
+  {
+    "id": 42,
+    "origin": "Tom Glavine",
+    "dest": "Dwight Evans",
+    "par": 2
+  },
+  {
+    "id": 43,
+    "origin": "Todd Helton",
+    "dest": "Harold Baines",
+    "par": 2
+  },
+  {
+    "id": 44,
+    "origin": "Chris Sale",
+    "dest": "Tony Perez",
+    "par": 3
+  },
+  {
+    "id": 45,
+    "origin": "Milt Pappas",
+    "dest": "Brandon Phillips",
+    "par": 3
+  },
+  {
+    "id": 46,
+    "origin": "Ryne Sandberg",
+    "dest": "Joey Votto",
+    "par": 2
+  },
+  {
+    "id": 47,
+    "origin": "Augie Galan",
+    "dest": "Mike Flanagan",
+    "par": 3
+  },
+  {
+    "id": 48,
+    "origin": "Harold Baines",
+    "dest": "Luke Appling",
+    "par": 3
+  },
+  {
+    "id": 49,
+    "origin": "Mel Harder",
+    "dest": "Milt Pappas",
+    "par": 2
+  },
+  {
+    "id": 50,
+    "origin": "Dwight Evans",
+    "dest": "Shano Collins",
+    "par": 4
+  },
+  {
+    "id": 51,
+    "origin": "Minnie Minoso",
+    "dest": "Brandon Phillips",
+    "par": 3
+  },
+  {
+    "id": 52,
+    "origin": "Ted Williams",
+    "dest": "Jim Palmer",
+    "par": 3
+  },
+  {
+    "id": 53,
+    "origin": "Grady Hatton",
+    "dest": "Mark Belanger",
+    "par": 2
+  },
+  {
+    "id": 54,
+    "origin": "Jake Daubert",
+    "dest": "Billy Herman",
+    "par": 2
+  },
+  {
+    "id": 55,
+    "origin": "Hoyt Wilhelm",
+    "dest": "Brian Downing",
+    "par": 2
+  },
+  {
+    "id": 56,
+    "origin": "Chipper Jones",
+    "dest": "Lee Smith",
+    "par": 2
+  },
+  {
+    "id": 57,
+    "origin": "Jim Hegan",
+    "dest": "Mike Trout",
+    "par": 4
+  },
+  {
+    "id": 58,
+    "origin": "Chipper Jones",
+    "dest": "Dave Concepcion",
+    "par": 2
+  },
+  {
+    "id": 59,
+    "origin": "Milt Pappas",
+    "dest": "Brian Downing",
+    "par": 2
+  },
+  {
+    "id": 60,
+    "origin": "Garret Anderson",
+    "dest": "Javy Lopez",
+    "par": 2
+  },
+  {
+    "id": 61,
+    "origin": "Mike Lum",
+    "dest": "Doug DeCinces",
+    "par": 2
+  },
+  {
+    "id": 62,
+    "origin": "Tony Perez",
+    "dest": "Ellis Burks",
+    "par": 2
+  },
+  {
+    "id": 63,
+    "origin": "Ted Williams",
+    "dest": "Greg Maddux",
+    "par": 4
+  },
+  {
+    "id": 64,
+    "origin": "Charlie Root",
+    "dest": "Dale Murphy",
+    "par": 4
+  },
+  {
+    "id": 65,
+    "origin": "Dennis Martinez",
+    "dest": "Bob Feller",
+    "par": 3
+  },
+  {
+    "id": 66,
+    "origin": "Mark Grace",
+    "dest": "Carl Yastrzemski",
+    "par": 2
+  },
+  {
+    "id": 67,
+    "origin": "Shano Collins",
+    "dest": "Bob Feller",
+    "par": 3
+  },
+  {
+    "id": 68,
+    "origin": "Jason Varitek",
+    "dest": "Rick Miller",
+    "par": 2
+  },
+  {
+    "id": 69,
+    "origin": "Ted Williams",
+    "dest": "Terry Crowley",
+    "par": 3
+  },
+  {
+    "id": 70,
+    "origin": "Dale Murphy",
+    "dest": "Mike Trout",
+    "par": 3
+  },
+  {
+    "id": 71,
+    "origin": "Billy Herman",
+    "dest": "Bucky Walters",
+    "par": 2
+  },
+  {
+    "id": 72,
+    "origin": "Ernie Banks",
+    "dest": "Luke Appling",
+    "par": 2
+  },
+  {
+    "id": 73,
+    "origin": "Luke Sewell",
+    "dest": "Red Faber",
+    "par": 2
+  },
+  {
+    "id": 74,
+    "origin": "John Lowenstein",
+    "dest": "Gabby Hartnett",
+    "par": 4
+  },
+  {
+    "id": 75,
+    "origin": "Rube Bressler",
+    "dest": "Johnny Cooney",
+    "par": 2
+  },
+  {
+    "id": 76,
+    "origin": "Julio Franco",
+    "dest": "Tim Wakefield",
+    "par": 2
+  },
+  {
+    "id": 77,
+    "origin": "Mark Grace",
+    "dest": "Thornton Lee",
+    "par": 4
+  },
+  {
+    "id": 78,
+    "origin": "Brandon Phillips",
+    "dest": "Ryne Sandberg",
+    "par": 2
+  },
+  {
+    "id": 79,
+    "origin": "Ted Lyons",
+    "dest": "Stan Hack",
+    "par": 2
+  },
+  {
+    "id": 80,
+    "origin": "Jim Hegan",
+    "dest": "Harry Hooper",
+    "par": 3
+  },
+  {
+    "id": 81,
+    "origin": "Red Faber",
+    "dest": "Stan Hack",
+    "par": 2
+  },
+  {
+    "id": 82,
+    "origin": "Mark Grace",
+    "dest": "Joe Nuxhall",
+    "par": 3
+  },
+  {
+    "id": 83,
+    "origin": "Chuck Finley",
+    "dest": "Jason Varitek",
+    "par": 2
+  },
+  {
+    "id": 84,
+    "origin": "Nick Markakis",
+    "dest": "Fred Lynn",
+    "par": 3
+  },
+  {
+    "id": 85,
+    "origin": "Jim Palmer",
+    "dest": "Eddie Miksis",
+    "par": 2
+  },
+  {
+    "id": 86,
+    "origin": "Jon Lester",
+    "dest": "Terry Crowley",
+    "par": 3
+  },
+  {
+    "id": 87,
+    "origin": "Early Wynn",
+    "dest": "Brady Anderson",
+    "par": 3
+  },
+  {
+    "id": 88,
+    "origin": "Don Kessinger",
+    "dest": "Carl Yastrzemski",
+    "par": 2
+  },
+  {
+    "id": 89,
+    "origin": "Eddie Miksis",
+    "dest": "Bob Kennedy",
+    "par": 2
+  }
+]
